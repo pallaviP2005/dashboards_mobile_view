@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@media (min-width:1280px) {
+    .main-cont{
+              width: 40%;
+              height: 100vh;
+              display: flex;
+        }
+    .sec1{
+            width: 10%;
+            height: 110%;
+            background-color: navy;
+        }
+    li{
+            padding: 13px;
+        }
+    .fav{
+            background-color: blue;
+            width: 250px;
+        }
+    .head-one{
+            position: absolute;
+            padding-top:0px;
+            padding-left: 20px;
+        }
+    .head{
+        padding-left: 20px;
+    } 
+    .box{
+            width: 150px;
+            height: 150px;
+            display: flex;
+            margin-right: 2px;
+            margin-left: 2px;
+            border-radius: 10px;
+        }    
+    .box-p{
+                width: 80% ;
+                height: 100%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                padding: 5px;
+                padding-left: 20px;
+    }
+   .imgss{
+            border-radius: 10px;
+            width: 120px;
+            height: 120px;
+        }
+    footer{
+            position: fixed;
+            top: 1060px;
+            left: 25px;
+        }  
+        
+}    
+
+@media (min-width:768px) {
+
+    .sec1{
+            width: 30%;
+            height: 110%;
+            background-color: navy;
+        }
+    .fav{
+            background-color: blue;
+        }
+    li{
+            padding: 13px;
+        }
+    .head-one{
+            position: absolute;
+            padding-top:0px;
+            padding-left: 20px;
+        }
+    .head{
+        padding-left: 20px;
+    }        
+    .box{
+            width: 150px;
+            height: 150px;
+            display: flex;
+            margin-right: 2px;
+            margin-left: 2px;
+            border-radius: 10px;
+        }    
+    .box-p{
+                width: 80% ;
+                height: 100%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                padding: 5px;
+                padding-left: 20px;
+    }
+   .imgss{
+            border-radius: 10px;
+            width: 120px;
+            height: 120px;
+        }
+    footer{
+            position: fixed;
+            top: 960px;
+            left: 25px;
+        }    
+}    
